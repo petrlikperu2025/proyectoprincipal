@@ -1,0 +1,452 @@
+[
+  {
+    "codigo": "P001",
+    "nombres": "María Elena",
+    "apellido": "Quispe Huamán",
+    "edad": 22,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "150101"
+  },
+  {
+    "codigo": "P002",
+    "nombres": "José Luis",
+    "apellido": "García Paredes",
+    "edad": 31,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "150102"
+  },
+  {
+    "codigo": "P003",
+    "nombres": "Ana Lucía",
+    "apellido": "Vásquez Rojas",
+    "edad": 27,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "150103"
+  },
+  {
+    "codigo": "P004",
+    "nombres": "Carlos Alberto",
+    "apellido": "Mendoza Salas",
+    "edad": 45,
+    "sexo": "M",
+    "estado_civil": "Divorciado",
+    "ubigeo": "150104"
+  },
+  {
+    "codigo": "P005",
+    "nombres": "Rosa Isabel",
+    "apellido": "Torres León",
+    "edad": 29,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "150105"
+  },
+  {
+    "codigo": "P006",
+    "nombres": "Miguel Ángel",
+    "apellido": "Flores Cárdenas",
+    "edad": 34,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "150106"
+  },
+  {
+    "codigo": "P007",
+    "nombres": "Diana Paola",
+    "apellido": "Ramírez Soto",
+    "edad": 24,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "150107"
+  },
+  {
+    "codigo": "P008",
+    "nombres": "Jorge Antonio",
+    "apellido": "Castillo Núñez",
+    "edad": 38,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "150108"
+  },
+  {
+    "codigo": "P009",
+    "nombres": "Patricia Elena",
+    "apellido": "Navarro Díaz",
+    "edad": 41,
+    "sexo": "F",
+    "estado_civil": "Viuda",
+    "ubigeo": "150109"
+  },
+  {
+    "codigo": "P010",
+    "nombres": "Luis Fernando",
+    "apellido": "Herrera Peña",
+    "edad": 26,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "150110"
+  },
+  {
+    "codigo": "P011",
+    "nombres": "Claudia Beatriz",
+    "apellido": "Pacheco Ruiz",
+    "edad": 33,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "150111"
+  },
+  {
+    "codigo": "P012",
+    "nombres": "Víctor Manuel",
+    "apellido": "Ramos Delgado",
+    "edad": 37,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "150112"
+  },
+  {
+    "codigo": "P013",
+    "nombres": "Karla Milagros",
+    "apellido": "Espinoza Chávez",
+    "edad": 21,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "150113"
+  },
+  {
+    "codigo": "P014",
+    "nombres": "Héctor Javier",
+    "apellido": "Aguilar Medina",
+    "edad": 48,
+    "sexo": "M",
+    "estado_civil": "Divorciado",
+    "ubigeo": "150114"
+  },
+  {
+    "codigo": "P015",
+    "nombres": "Sandra Rocío",
+    "apellido": "Campos Vera",
+    "edad": 30,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "150115"
+  },
+  {
+    "codigo": "P016",
+    "nombres": "Renato César",
+    "apellido": "Silva Mora",
+    "edad": 28,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "150116"
+  },
+  {
+    "codigo": "P017",
+    "nombres": "Flor María",
+    "apellido": "Benites Cruz",
+    "edad": 35,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "150117"
+  },
+  {
+    "codigo": "P018",
+    "nombres": "Edwin Omar",
+    "apellido": "Salazar Ortiz",
+    "edad": 39,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "150118"
+  },
+  {
+    "codigo": "P019",
+    "nombres": "Gabriela Andrea",
+    "apellido": "Morales Fuentes",
+    "edad": 25,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "150119"
+  },
+  {
+    "codigo": "P020",
+    "nombres": "Pedro Enrique",
+    "apellido": "Valdez Acosta",
+    "edad": 43,
+    "sexo": "M",
+    "estado_civil": "Viudo",
+    "ubigeo": "150120"
+  },
+  {
+    "codigo": "P021",
+    "nombres": "Andrea Sofía",
+    "apellido": "Cabrera Luna",
+    "edad": 23,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "130101"
+  },
+  {
+    "codigo": "P022",
+    "nombres": "Ricardo Andrés",
+    "apellido": "Guerrero Prado",
+    "edad": 32,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "130102"
+  },
+  {
+    "codigo": "P023",
+    "nombres": "Mónica Pilar",
+    "apellido": "Arias Valera",
+    "edad": 36,
+    "sexo": "F",
+    "estado_civil": "Divorciada",
+    "ubigeo": "130103"
+  },
+  {
+    "codigo": "P024",
+    "nombres": "Daniel Esteban",
+    "apellido": "López Segura",
+    "edad": 27,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "130104"
+  },
+  {
+    "codigo": "P025",
+    "nombres": "Yessica Noemí",
+    "apellido": "Romero Tello",
+    "edad": 40,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "130105"
+  },
+  {
+    "codigo": "P026",
+    "nombres": "Álvaro Renato",
+    "apellido": "Málaga Cueva",
+    "edad": 29,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "040101"
+  },
+  {
+    "codigo": "P027",
+    "nombres": "Verónica Liz",
+    "apellido": "Peña Arce",
+    "edad": 42,
+    "sexo": "F",
+    "estado_civil": "Viuda",
+    "ubigeo": "040102"
+  },
+  {
+    "codigo": "P028",
+    "nombres": "Franklin José",
+    "apellido": "Tapia Sarmiento",
+    "edad": 31,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "040103"
+  },
+  {
+    "codigo": "P029",
+    "nombres": "Liliana Marisol",
+    "apellido": "Ríos Palomino",
+    "edad": 26,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "040104"
+  },
+  {
+    "codigo": "P030",
+    "nombres": "Mauricio Iván",
+    "apellido": "Carrasco Aliaga",
+    "edad": 44,
+    "sexo": "M",
+    "estado_civil": "Divorciado",
+    "ubigeo": "040105"
+  },
+  {
+    "codigo": "P031",
+    "nombres": "Nathaly Fiorella",
+    "apellido": "Sánchez Yupanqui",
+    "edad": 28,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "080101"
+  },
+  {
+    "codigo": "P032",
+    "nombres": "César Augusto",
+    "apellido": "Vega Condori",
+    "edad": 33,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "080102"
+  },
+  {
+    "codigo": "P033",
+    "nombres": "Paola Jimena",
+    "apellido": "Huerta Choque",
+    "edad": 24,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "080103"
+  },
+  {
+    "codigo": "P034",
+    "nombres": "Óscar David",
+    "apellido": "Córdova Peralta",
+    "edad": 46,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "080104"
+  },
+  {
+    "codigo": "P035",
+    "nombres": "Tatiana Luz",
+    "apellido": "Mamani Quispe",
+    "edad": 27,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "080105"
+  },
+  {
+    "codigo": "P036",
+    "nombres": "Wilmer Adolfo",
+    "apellido": "Zapata Vilca",
+    "edad": 38,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "210101"
+  },
+  {
+    "codigo": "P037",
+    "nombres": "Ruth Carolina",
+    "apellido": "Poma Huanca",
+    "edad": 34,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "210102"
+  },
+  {
+    "codigo": "P038",
+    "nombres": "Kevin Sebastián",
+    "apellido": "Urbina Llerena",
+    "edad": 22,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "210103"
+  },
+  {
+    "codigo": "P039",
+    "nombres": "Elena Judith",
+    "apellido": "Gálvez Chura",
+    "edad": 47,
+    "sexo": "F",
+    "estado_civil": "Viuda",
+    "ubigeo": "210104"
+  },
+  {
+    "codigo": "P040",
+    "nombres": "Martín Alonso",
+    "apellido": "Huamán Pari",
+    "edad": 30,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "210105"
+  },
+  {
+    "codigo": "P041",
+    "nombres": "Pamela Nicole",
+    "apellido": "Soto Villanueva",
+    "edad": 25,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "200101"
+  },
+  {
+    "codigo": "P042",
+    "nombres": "Raúl Eduardo",
+    "apellido": "Palacios Reátegui",
+    "edad": 36,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "200102"
+  },
+  {
+    "codigo": "P043",
+    "nombres": "Milagros Fernanda",
+    "apellido": "Cárdenas Torres",
+    "edad": 29,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "200103"
+  },
+  {
+    "codigo": "P044",
+    "nombres": "Diego Armando",
+    "apellido": "Reyes Milla",
+    "edad": 41,
+    "sexo": "M",
+    "estado_civil": "Divorciado",
+    "ubigeo": "200104"
+  },
+  {
+    "codigo": "P045",
+    "nombres": "Lorena Giselle",
+    "apellido": "Delgado Flores",
+    "edad": 32,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "200105"
+  },
+  {
+    "codigo": "P046",
+    "nombres": "Bruno Nicolás",
+    "apellido": "Cornejo Díaz",
+    "edad": 27,
+    "sexo": "M",
+    "estado_civil": "Soltero",
+    "ubigeo": "160101"
+  },
+  {
+    "codigo": "P047",
+    "nombres": "Fiorella Alejandra",
+    "apellido": "Vela Pinedo",
+    "edad": 35,
+    "sexo": "F",
+    "estado_civil": "Casada",
+    "ubigeo": "160102"
+  },
+  {
+    "codigo": "P048",
+    "nombres": "Julio César",
+    "apellido": "Chávez Bardales",
+    "edad": 43,
+    "sexo": "M",
+    "estado_civil": "Casado",
+    "ubigeo": "160103"
+  },
+  {
+    "codigo": "P049",
+    "nombres": "Noelia Estefany",
+    "apellido": "Ruiz Tenazoa",
+    "edad": 23,
+    "sexo": "F",
+    "estado_civil": "Soltera",
+    "ubigeo": "160104"
+  },
+  {
+    "codigo": "P050",
+    "nombres": "Christian Paolo",
+    "apellido": "Pérez Dávila",
+    "edad": 39,
+    "sexo": "M",
+    "estado_civil": "Viudo",
+    "ubigeo": "160105"
+  }
+]
